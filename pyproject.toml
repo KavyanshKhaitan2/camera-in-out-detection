@@ -1,0 +1,12 @@
+[project]
+name = "camera-in-out-detection"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "cvlib>=0.2.7",
+    "opencv-contrib-python>=4.13.0.92",
+    "opencv-python>=4.13.0.92",
+    "opencv-stubs>=0.1.3",
+]
