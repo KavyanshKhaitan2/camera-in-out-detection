@@ -14,6 +14,10 @@ credentials = {
     #     "ip": "192.168.2.162",
     #     "password": "IUCNTU",
     # },
+    "rh_front": {
+        "ip": "192.168.2.62",
+        "password": "",
+    },
     "passage": {
         "ip": "192.168.2.109",
         "password": "PRWJIC",
